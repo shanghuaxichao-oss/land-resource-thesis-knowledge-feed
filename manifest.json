@@ -1,8 +1,8 @@
 {
   "package_key": "land-resource-auto-update",
-  "version": "2026.12.03.0228",
-  "package_url": "https://raw.githubusercontent.com/shanghuaxichao-oss/land-resource-thesis-knowledge-feed/main/packages/knowledge-2026.12.03.0228.json",
-  "sha256": "7b8f83190d693f177acceb0cbb1856635f150272b5c2cce977ea06415a8f7a1e",
-  "signature": "eUGwq4GhwfVboe4F5wSPJY4RGe272D2DA0t8yObo8xYw8icxwNeVOXK3QSs01tRX5uEDW/V7UB6Idn9G/jMiDA==",
+  "version": "2026.12.08.1434",
+  "package_url": "https://raw.githubusercontent.com/shanghuaxichao-oss/land-resource-thesis-knowledge-feed/main/packages/knowledge-2026.12.08.1434.json",
+  "sha256": "a6b4666f09444b6b79336f6cf50a9774b7e4af2e0f882fc8401e0f04bd231977",
+  "signature": "+W1h9nkufQeHQQO5ExUkrB3Dq1zjn9zB6fZ/+L0QFsTzi5FjSOd5Kyk7H6LvfaWETPsSFcLyn/KnHg4vBvidDg==",
   "review_required": true
 }
